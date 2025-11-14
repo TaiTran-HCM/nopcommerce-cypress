@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Build your own computer",
+      "price": "$1,200.00",
+      "rate": "0%",
+      "link": "/build-your-own-computer"
+    }],
+  "keyword": "computer"
+}

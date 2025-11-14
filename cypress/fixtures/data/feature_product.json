@@ -1,0 +1,32 @@
+{
+  "products": [
+    {
+      "id": "18",
+      "name": "HTC smartphone",
+      "price": "$245.00",
+      "rate": "100%",
+      "link": "/htc-smartphone"
+    },
+    {
+      "id": "4",
+      "name": "Apple MacBook Pro",
+      "price": "$1,800.00",
+      "rate": "0%",
+      "link": "/apple-macbook-pro"
+    },
+    {
+      "id": "42",
+      "name": "$25 Virtual Gift Card",
+      "price": "$25.00",
+      "rate": "100%",
+      "link": "/25-virtual-gift-card"
+    },
+    {
+      "id": "1",
+      "name": "Build your own computer",
+      "price": "$1,200.00",
+      "rate": "0%",
+      "link": "/build-your-own-computer"
+    }
+  ]
+}
