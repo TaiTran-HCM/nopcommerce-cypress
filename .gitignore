@@ -1,0 +1,34 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cypress generated files
+cypress/videos/
+cypress/screenshots/
+cypress/reports/
+cypress/downloads/
+
+# Cypress config cache
+.cypress-cache/
+.cypress/
+
+# Allure results (if using Allure)
+allure-results/
+allure-report/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# VSCode settings (optional)
+.vscode/
+
+# Idea settings (optional)
+.idea/
